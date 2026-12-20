@@ -12,7 +12,7 @@ A video game developed by [Hinterland Games](https://hinterlandgames.com/).**
  AutumnComforts is a modification that adds new Autumn themed recipes and food items.
   
   - **New Food Items:** Pumpkin Pie, Pumpkin Soup, Roasted Pumpkin Seeds, Pumpkin Spice Latte, Prepared Pumpkin.
-  - **New Decorative Items** Pumpkin, Decorative Pumpkin.
+  - **New Decorative Items:** Pumpkin, Decorative Pumpkin.
 
 ## **Showcase**
 
